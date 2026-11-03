@@ -1,0 +1,44 @@
+Options -Indexes
+DirectoryIndex index.html index.php
+
+<FilesMatch "\.(json|tmp|txt|md)$">
+  Require all denied
+</FilesMatch>
+<Files "build.php">
+  Require all denied
+</Files>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # HTTPS obligatoire
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  # Anciennes adresses du site WordPress
+  RewriteRule ^a-propos/?$ a-propos.html [R=301,L]
+  RewriteRule ^ebir/?$ ebir.html [R=301,L]
+  RewriteRule ^rst/?$ rst.html [R=301,L]
+  RewriteRule ^(nos-)?enseignements/?$ enseignements.html [R=301,L]
+  RewriteRule ^contact/?$ contact.html [R=301,L]
+  RewriteRule ^portfolio/creative-labs/?$ evenement-seminaire-de-pentecote-2026.html [R=301,L]
+  RewriteRule ^portfolio/seminaire-de-prise-des-portes-juin-2025/?$ evenement-seminaire-de-prise-des-portes-juin-2025.html [R=301,L]
+  RewriteRule ^portfolio/retraite-spirituelle-de-transformation-sept-2025/?$ evenement-retraite-spirituelle-de-transformation-sept-2025.html [R=301,L]
+  RewriteRule ^portfolio/g123-famille-royale-delivrance-familiale/?$ evenement-g123-famille-royale-delivrance-familiale.html [R=301,L]
+  RewriteRule ^portfolio/seminaire-de-prise-de-portes-comprendre-les-saisons/?$ evenement-seminaire-de-prise-de-portes-comprendre-les-saisons.html [R=301,L]
+  RewriteRule ^portfolio/ceremonie-de-remise-de-diplomes-ebir-2026(-2)?/?$ evenement-ceremonie-de-remise-de-diplomes-ebir-2026.html [R=301,L]
+  RewriteRule ^(project|portfolio|portfolio-cat)(/.*)?$ evenements.html [R=301,L]
+  RewriteRule ^(wp-admin|wp-login\.php)(/.*)?$ admin/ [R=301,L]
+  RewriteRule ^(wp-content|wp-includes)/ - [R=410,L]
+
+  # Autres anciennes pages (articles, catégories…) : retour à l'accueil
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^[a-z0-9-]+/?$ / [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

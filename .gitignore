@@ -1,0 +1,8 @@
+# Identifiants et données propres au serveur
+data/config.php
+data/setup-code.txt
+data/login-throttle.json
+data/backups/
+
+# Fichiers temporaires
+*.tmp

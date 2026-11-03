@@ -1,0 +1,835 @@
+{
+    "site": {
+        "nom": "ICN",
+        "slogan": "Instrument de Christ pour les Nations",
+        "email": "instrumentdechristdesnations@gmail.com",
+        "email_contact": "kouameagustin07@gmail.com",
+        "telephone": "+225 07 08 93 86 47",
+        "telephone2": "+225 01 60 85 08 18",
+        "adresse": "Ambassade ICN, Bingerville, 200 m du Supermarché Bon Prix, route de la Sablière",
+        "adresse_courte": "Ambassade ICN, Bingerville\nRoute de la Sablière",
+        "carte": "Bingerville, Côte d'Ivoire",
+        "logo": "design-sans-titre.png",
+        "pied_texte": "ICN – Instrument de Christ pour les Nations. Un mouvement royal fondé en 1997 à Bouaké, pour former des disciples solides et les envoyer dans toutes les nations.",
+        "newsletter": "Restez informé des activités, formations et événements d'ICN.",
+        "bouton_nav": "S'inscrire à l'EBIR"
+    },
+    "hero": {
+        "slides": [
+            {
+                "etiquette": "ICN · Bingerville",
+                "ligne1": "La Pensée",
+                "ligne2": "du mois",
+                "icone": "calendrier",
+                "sous_titre": "Jeudi 21 juin à 18h30",
+                "bouton1": "En savoir plus",
+                "lien1": "enseignements.html",
+                "bouton2": "Nos enseignements",
+                "lien2": "enseignements.html#videos",
+                "image": "whatsapp-image-2026-09-01-at-6.28.09-pm.jpeg",
+                "onglet": "La pensée du mois",
+                "onglet_sous": "Septembre",
+                "pastille_titre": "Rév. Augustin KOUAME",
+                "pastille_sous": "Romains 5:5",
+                "pastille_image": "aa.jpg",
+                "pastille_icone": "flame"
+            },
+            {
+                "etiquette": "Formation biblique · EBIR",
+                "ligne1": "Retraite spirituelle",
+                "ligne2": "de transformation",
+                "icone": "calendrier",
+                "sous_titre": "Le 27 juin 2026",
+                "bouton1": "En savoir plus",
+                "lien1": "rst.html",
+                "bouton2": "S'inscrire à la RST",
+                "lien2": "rst.html#inscription",
+                "image": "789034063_28499552139735616_939666815656411596_n.jpg",
+                "onglet": "Retraite RST",
+                "onglet_sous": "Le 27 juin 2026",
+                "pastille_titre": "3 jours intensifs",
+                "pastille_sous": "ICN Bingerville",
+                "pastille_image": "",
+                "pastille_icone": "flame"
+            },
+            {
+                "etiquette": "Église ICN · Bingerville",
+                "ligne1": "EBIR-CIBLE",
+                "ligne2": "rentrée 2026-2027",
+                "icone": "cap",
+                "sous_titre": "Depuis 1997, ICN forme des disciples solides, transforme des vies et les envoie pour la gloire de Dieu dans toutes les nations.",
+                "bouton1": "Découvrir l'EBIR",
+                "lien1": "ebir.html",
+                "bouton2": "S'inscrire",
+                "lien2": "ebir.html#inscription",
+                "image": "flayer-ebir-2026.jpeg",
+                "onglet": "Rentrée EBIR-CIBLE",
+                "onglet_sous": "Inscriptions ouvertes",
+                "pastille_titre": "Inscriptions ouvertes",
+                "pastille_sous": "Diplômes reconnus",
+                "pastille_image": "",
+                "pastille_icone": "cap"
+            }
+        ]
+    },
+    "accueil": {
+        "qui": {
+            "etiquette": "Qui sommes-nous",
+            "titre": "Un mouvement royal mandaté pour les nations",
+            "texte": "Fondée en 1997 à Bouaké, ICN est un mouvement royal structuré, mandaté pour prêcher l'Évangile du Royaume, former des disciples solides et les envoyer embraser les nations pour la gloire de Dieu.",
+            "points": [
+                "Former des disciples solides et engagés",
+                "Transformer chaque vie par la Parole du Royaume",
+                "Envoyer des ambassadeurs dans toutes les nations"
+            ],
+            "image": "gemini_generated_image_g0g7cgg0g7cgg0g7.png",
+            "bouton": "En savoir plus"
+        },
+        "formations": {
+            "etiquette": "Nos formations",
+            "titre": "L'École Biblique du Royaume · EBIR",
+            "texte": "Depuis 1997, ICN forme des disciples solides, transforme des vies et les envoie pour la gloire de Dieu dans toutes les nations.",
+            "cartes": [
+                {
+                    "icone": "",
+                    "image": "design_sans_titre__10_-removebg-preview.png",
+                    "titre": "EBIR",
+                    "texte": "Étudiez en Côte d'Ivoire pour des diplômes canadiens et américains. Formation biblique complète du Certificate au Doctorat."
+                },
+                {
+                    "icone": "book",
+                    "image": "",
+                    "titre": "Cursus Normal",
+                    "texte": "Cursus normal couronné par une attestation et un diplôme reconnu."
+                },
+                {
+                    "icone": "cap",
+                    "image": "",
+                    "titre": "Diplôme International",
+                    "texte": "Obtenez une certification officielle à l'issue de votre parcours de formation."
+                }
+            ],
+            "bouton": "S'inscrire à l'EBIR"
+        },
+        "rst": {
+            "etiquette": "RST",
+            "titre": "La Retraite Spirituelle de Transformation",
+            "texte": "La RST est un temps intense de prière, d'enseignement et de transformation spirituelle, organisé chaque trimestre à ICN Bingerville.",
+            "cartes": [
+                {
+                    "icone": "flame",
+                    "image": "",
+                    "titre": "3 Jours Intensifs",
+                    "texte": "Trois jours de prière, d'enseignement et de délivrance pour une transformation profonde et durable."
+                },
+                {
+                    "icone": "book",
+                    "image": "",
+                    "titre": "Chaque Trimestre",
+                    "texte": "La RST se déroule entre le 19 et le 22 du premier mois de chaque trimestre : janvier, avril, juillet, octobre."
+                },
+                {
+                    "icone": "heart",
+                    "image": "",
+                    "titre": "Ouvert à Tous",
+                    "texte": "Pasteurs, appelés, anciens, diacres, responsables et tout disciple désirant une rencontre profonde avec Dieu."
+                }
+            ],
+            "bouton": "S'inscrire à la RST"
+        },
+        "evenements": {
+            "etiquette": "Nos événements",
+            "titre": "Moments forts et événements passés",
+            "bouton": "Voir tous les événements"
+        },
+        "ambassades": {
+            "etiquette": "Nos ambassades",
+            "titre": "Un mouvement, trois ambassades pour les nations",
+            "texte": "L'impact d'Instruments de Christ pour les Nations se déploie à travers ses différentes églises locales et sa communauté en ligne. Découvrez nos communautés, trouvez l'ancrage spirituel qui vous correspond et grandissez à nos côtés.",
+            "onglets": [
+                {
+                    "onglet": "Ambassade du Salut",
+                    "image": "19.jpg",
+                    "titre": "ICN Bingerville · Ambassade du Salut",
+                    "texte": "L'Église ICN Bingerville vous accueille au cœur de son Ambassade pour des moments intenses de communion, d'édification et de prière.",
+                    "points": [
+                        "Culte de louange : dimanche 8h00 – 11h30",
+                        "Jeudi de Victoire : 19h – 20h30",
+                        "Intersession et délivrance : mardi 19h30"
+                    ],
+                    "ancre": "salut"
+                },
+                {
+                    "onglet": "Ambassade de Gloire",
+                    "image": "whatsapp-image-2026-05-27-at-20.27.46-2.jpeg",
+                    "titre": "ICN France · Ambassade de Gloire",
+                    "texte": "Que vous soyez en France ou ailleurs, l'Ambassade de Gloire efface les distances grâce à ses programmes digitaux et ses rendez-vous communautaires.",
+                    "points": [
+                        "Culte dominical en ligne : dimanche 13h – 15h",
+                        "Programmes hebdomadaires en ligne",
+                        "Une église sans frontières"
+                    ],
+                    "ancre": "gloire"
+                },
+                {
+                    "onglet": "Ambassade Shekina",
+                    "image": "21.jpg",
+                    "titre": "ICN Yopougon · Ambassade Shekina",
+                    "texte": "L'Église ICN Yopougon vous ouvre ses portes au sein de l'Ambassade Shekina. Venez partager des moments authentiques de foi et grandir ensemble.",
+                    "points": [
+                        "Dans sa Présence : dimanche 9h – 12h",
+                        "Édification et formation : jeudi 19h – 20h30",
+                        "Intersessions puissantes : mardi 18h – 20h30"
+                    ],
+                    "ancre": "shekina"
+                }
+            ],
+            "bouton": "Voir nos programmes"
+        }
+    },
+    "contact_bandeau": {
+        "etiquette": "Contactez-nous",
+        "titre": "Parlons de votre appel",
+        "texte": "Une question, une inscription ou une demande de prière ? Notre équipe vous répond avec joie.",
+        "bouton": "Nous contacter",
+        "image": "n15.jpg"
+    },
+    "a_propos": {
+        "titre": "À propos",
+        "intro": "Instrument de Christ pour les Nations : un mouvement royal né pour les nations.",
+        "qui": {
+            "etiquette": "Qui sommes-nous",
+            "titre": "Un mouvement royal né pour les nations",
+            "texte": "Fondée en 1997 à Bouaké par le Rév. Augustin KOUAME, ICN est un mouvement royal structuré, mandaté pour prêcher l'Évangile du Royaume, former des disciples et les envoyer embraser les nations.",
+            "image": "aa.jpg",
+            "cartes": [
+                {
+                    "icone": "",
+                    "image": "design_sans_titre__10_-removebg-preview.png",
+                    "titre": "Formation Biblique",
+                    "texte": "Des enseignements approfondis de la Parole de Dieu pour équiper chaque disciple à marcher dans l'autorité du Royaume."
+                },
+                {
+                    "icone": "",
+                    "image": "design_sans_titre__11_-removebg-preview.png",
+                    "titre": "Retraite Spirituelle",
+                    "texte": "Retraite Spirituelle Transformation (RST), initiée par le Rév. Augustin KOUAME : un temps de mise à part spirituelle intense."
+                }
+            ]
+        },
+        "vision": {
+            "etiquette": "Notre vision",
+            "titre": "L'École Biblique du Royaume",
+            "texte": "ICN (Instruments de Christ pour les Nations), notion de corporation, et Nation comme pays, est une ambassade du Royaume des cieux qui œuvre pour la proclamation de l'Évangile du Royaume et pour l'extension du Royaume dans toutes les nations par la démonstration des œuvres du Saint-Esprit.",
+            "image": "design-sans-titre-2.png",
+            "chiffre": "15",
+            "chiffre_texte": "ans de ministère"
+        },
+        "forces": {
+            "etiquette": "Nos forces",
+            "titre": "Ce qui fait la force d'ICN",
+            "texte": "Depuis 15 ans, ICN s'appuie sur des valeurs solides pour former des disciples capables de transformer les nations.",
+            "image": "gemini_generated_image_67v09w67v09w67v0.png",
+            "barres": [
+                {
+                    "libelle": "Formation biblique",
+                    "pourcentage": 95
+                },
+                {
+                    "libelle": "Transformation spirituelle",
+                    "pourcentage": 90
+                },
+                {
+                    "libelle": "Impact dans les nations",
+                    "pourcentage": 85
+                },
+                {
+                    "libelle": "Excellence royale",
+                    "pourcentage": 98
+                }
+            ]
+        },
+        "ambassades": {
+            "etiquette": "Nos ambassades",
+            "titre": "Un mouvement, trois ambassades",
+            "liste": [
+                {
+                    "ancre": "salut",
+                    "etiquette": "Ambassade du Salut",
+                    "titre": "Découvrez l'Ambassade du Salut",
+                    "texte": "L'Église ICN Bingerville vous accueille au cœur de son Ambassade pour des moments intenses de communion, d'édification et de prière. Rejoignez notre communauté locale pour vivre une expérience spirituelle unique et impacter notre génération.",
+                    "image": "p1.jpg",
+                    "points": [
+                        "Culte de louange et d'adoration : dimanche de 8h00 à 11h30",
+                        "Jeudi de Victoire : chaque jeudi, enseignement approfondi de 19h à 20h30",
+                        "Intersessions et délivrance : mardi à 19h30",
+                        "Mercredi : dès 9h00, réceptions et écoute"
+                    ]
+                },
+                {
+                    "ancre": "gloire",
+                    "etiquette": "ICN France · Ambassade de Gloire",
+                    "titre": "Connectez-vous à l'Ambassade de Gloire",
+                    "texte": "Que vous soyez en France ou ailleurs, l'Ambassade de Gloire efface les distances. Grâce à nos programmes digitaux et nos rendez-vous communautaires, vivez l'impact d'ICN directement depuis chez vous.",
+                    "image": "gemini_generated_image_3hp423hp423hp423.png",
+                    "points": [
+                        "Culte dominical en ligne : dimanche de 13h00 à 15h00",
+                        "Programmes hebdomadaires en ligne : suivez l'essentiel de nos rendez-vous",
+                        "Une église sans frontières : une communauté connectée, accessible et disponible pour vous accompagner à distance"
+                    ]
+                },
+                {
+                    "ancre": "shekina",
+                    "etiquette": "ICN Yopougon · Ambassade Shekina",
+                    "titre": "Bienvenue à l'Ambassade Shekina",
+                    "texte": "L'Église ICN Yopougon vous ouvre ses portes au sein de l'Ambassade Shekina. Venez partager des moments authentiques de foi, briser les barrières par la prière et grandir ensemble grâce à des enseignements inspirants et dynamiques.",
+                    "image": "whatsapp-image-2026-05-27-at-20.27.45.jpeg",
+                    "points": [
+                        "Dans sa Présence : dimanche de 09h00 à 12h00",
+                        "Édification et formation : jeudi de 19h00 à 20h30",
+                        "Intersessions puissantes : mardi de 18h00 à 20h30"
+                    ]
+                }
+            ],
+            "bande_photos": [
+                "n15.jpg",
+                "gemini_generated_image_g0g7cgg0g7cgg0g7.png",
+                "design-sans-titre-2.png",
+                "19.jpg",
+                "aaa.jpg",
+                "aa.jpg",
+                "gemini_generated_image_67v09w67v09w67v0.png",
+                "gemini_generated_image_eplbifeplbifeplb.png"
+            ]
+        },
+        "galerie": {
+            "etiquette": "Galerie",
+            "titre": "La vie de nos ambassades",
+            "images": [
+                "whatsapp-image-2026-05-27-at-20.27.46.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.46-2.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.46-1.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.46-3.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.47-4.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.47-2.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.47-1.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.47.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.46-4.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.48-3.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.48-2.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.48-1.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.48.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.47-3.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.48-4.jpeg",
+                "whatsapp-image-2026-05-27-at-20.27.45.jpeg"
+            ]
+        },
+        "temoignages": {
+            "etiquette": "Témoignages",
+            "titre": "Des vies transformées",
+            "liste": [
+                {
+                    "texte": "Ce que j'ai appris à l'EBIR dépasse le simple cadre académique. C'est une expérience profonde de transformation personnelle qui m'a outillé pour devenir un disciple actif et engagé dans la mission d'ICN.",
+                    "nom": "Marc Yao",
+                    "role": "Membre actif",
+                    "image": "view-this-snap-on-snapchat.jpg"
+                },
+                {
+                    "texte": "L'École Biblique du Royaume a radicalement changé ma compréhension du message du Royaume. Grâce à cet enseignement, j'ai non seulement été formé, mais véritablement transformé pour impacter mon entourage.",
+                    "nom": "Nova Anderson",
+                    "role": "CMO",
+                    "image": "telechargement-4.jpg"
+                }
+            ]
+        }
+    },
+    "ebir": {
+        "titre": "École Biblique du Royaume",
+        "intro": "Rejoignez notre cursus académique de 2 ans et ouvrez la voie vers l'excellence théologique.",
+        "ecole": {
+            "etiquette": "École",
+            "titre": "École Biblique du Royaume",
+            "texte": "Rejoignez notre cursus académique de 2 ans et ouvrez la voie vers l'excellence théologique.",
+            "image": "design-sans-titre-12.png",
+            "barres": [
+                {
+                    "libelle": "Enseignement biblique",
+                    "pourcentage": 95
+                },
+                {
+                    "libelle": "Formation des disciples",
+                    "pourcentage": 90
+                }
+            ],
+            "bouton": "S'inscrire à l'EBIR"
+        },
+        "formations": {
+            "etiquette": "Nos formations",
+            "titre": "L'École Biblique du Royaume vous équipe",
+            "texte": "L'EBIR vous offre une formation biblique complète, reconnue internationalement, pour faire de vous un disciple solide, capable d'impacter votre génération.",
+            "cartes": [
+                {
+                    "icone": "cap",
+                    "image": "",
+                    "titre": "Diplôme · Cycle EBIR",
+                    "texte": "Suivez un cursus de 2 ans au sein de l'École Biblique du Royaume (EBIR). Grâce à notre partenariat international, vous avez la possibilité de poursuivre vos études de théologie avec Covenant University (États-Unis / Canada) jusqu'au Doctorat (PhD)."
+                },
+                {
+                    "icone": "book",
+                    "image": "",
+                    "titre": "Diplôme EBIR et Certification",
+                    "texte": "Obtenez une certification officielle à l'issue de votre parcours de formation. Grâce à la cérémonie solennelle de remise de diplôme organisée au sein de l'Ambassade, vous validez un parcours académique reconnu et célébrez votre réussite."
+                },
+                {
+                    "icone": "globe",
+                    "image": "",
+                    "titre": "Format Hybride",
+                    "texte": "Profitez d'un format hybride flexible combinant exactement 2 séances en présentiel et 2 séances en ligne. Conçu pour tous les corps de métier, ce rythme s'ajuste à votre emploi du temps et vos obligations."
+                }
+            ],
+            "bouton": "S'inscrire à l'EBIR"
+        },
+        "partenaires": [
+            {
+                "etiquette": "Covenant University",
+                "titre": "Covenant University, notre partenaire américain",
+                "texte": "Covenant University est une université chrétienne basée aux États-Unis. Après le cursus EBIR de 2 ans, les étudiants peuvent poursuivre leur formation avec Covenant University jusqu'au Doctorat, soit 5 à 6 ans supplémentaires selon leur choix.",
+                "image": "design-sans-titre-13.png"
+            },
+            {
+                "etiquette": "Covenant University · CIBLE",
+                "titre": "CIBLE, notre représentant au Canada",
+                "texte": "CIBLE (Canadian Institution of Bible and Leadership Education) est le représentant officiel de Covenant University au Canada. C'est à travers CIBLE que l'EBIR délivre ses certifications reconnues au niveau international. Depuis 15 ans, ICN s'appuie sur des valeurs solides pour former des disciples capables de transformer les nations.",
+                "image": "design-sans-titre-15.png"
+            }
+        ],
+        "apprentissage": {
+            "etiquette": "Apprentissage",
+            "titre": "Préparez-vous à impacter votre génération",
+            "texte": "L'EBIR propose un parcours de formation unique centré sur un objectif clair : former pour transformer les nations. Un programme d'excellence accessible à tous, conçu pour révéler votre potentiel au service du Royaume.",
+            "image": "gemini_generated_image_ils1ztils1ztils1.png",
+            "points": [
+                "01 · Une mission claire",
+                "02 · Aucun prérequis",
+                "03 · Certification"
+            ]
+        },
+        "faq": {
+            "etiquette": "FAQ",
+            "titre": "Questions fréquentes sur l'EBIR",
+            "texte": "Vous avez des questions sur les inscriptions, les cours ou les diplômes ? Retrouvez les réponses ici.",
+            "bouton": "S'inscrire à l'EBIR",
+            "questions": [
+                {
+                    "question": "Comment s'inscrire à l'EBIR ?",
+                    "reponse": "Contactez-nous au 0708938647 ou rendez-vous à Bingerville, 200 m du Supermarché Bon Prix, route de la Sablière. Les inscriptions sont ouvertes et se poursuivent."
+                },
+                {
+                    "question": "Quels sont les frais de scolarité ?",
+                    "reponse": "Pour connaître les tarifs en vigueur de la session actuelle, veuillez contacter le secrétariat de l'école. Sachez que des facilités de paiement sont disponibles pour vous permettre de suivre votre formation en toute sérénité."
+                },
+                {
+                    "question": "Les cours sont-ils disponibles en ligne ?",
+                    "reponse": "Oui ! L'EBIR propose des cours en présentiel et en ligne, adaptés à votre emploi du temps."
+                },
+                {
+                    "question": "Quels diplômes peut-on obtenir ?",
+                    "reponse": "À la fin de votre cursus académique, une certification officielle de l'EBIR vous sera délivrée. Les réussites sont célébrées lors d'une grande cérémonie de remise de diplômes organisée au sein de l'Ambassade ICN."
+                }
+            ]
+        },
+        "defilant": "Diplômé à EBIR",
+        "galerie": [
+            "design-sans-titre-3.png",
+            "ee-2.jpeg",
+            "gemini_generated_image_ils1ztils1ztils1.png",
+            "f.jpeg",
+            "ff.jpeg",
+            "ffff.jpeg",
+            "cb.jpeg",
+            "bb.jpeg",
+            "bbbb.jpeg",
+            "qq.jpeg",
+            "unnamed-file-10.jpeg",
+            "unnamed-file-4.jpeg"
+        ]
+    },
+    "rst": {
+        "titre": "Retraite Spirituelle de Transformation",
+        "intro": "Trois jours intensifs de prière, d'enseignement et de délivrance pour une transformation spirituelle profonde. La RST se tient chaque trimestre à ICN Bingerville.",
+        "retraite": {
+            "etiquette": "Retraite",
+            "titre": "Retraite Spirituelle de Transformation",
+            "texte": "Trois jours intensifs de prière, d'enseignement et de délivrance pour une transformation spirituelle profonde. La RST se tient chaque trimestre à ICN Bingerville.",
+            "image": "design-sans-titre-14.png",
+            "bouton": "S'inscrire à la RST"
+        },
+        "retraites": {
+            "etiquette": "Nos retraites",
+            "titre": "La Retraite Spirituelle de Transformation vous attend",
+            "texte": "La RST est un temps intense de prière, d'enseignement et de transformation spirituelle, organisé chaque trimestre à ICN Bingerville.",
+            "cartes": [
+                {
+                    "icone": "flame",
+                    "image": "",
+                    "titre": "3 Jours Intensifs",
+                    "texte": "Trois jours de prière, d'enseignement et de délivrance pour une transformation profonde et durable."
+                },
+                {
+                    "icone": "book",
+                    "image": "",
+                    "titre": "Chaque Trimestre",
+                    "texte": "La RST se déroule entre le 19 et le 22 du premier mois de chaque trimestre : janvier, avril, juillet, octobre."
+                },
+                {
+                    "icone": "heart",
+                    "image": "",
+                    "titre": "Ouvert à Tous",
+                    "texte": "Pasteurs, appelés, anciens, diacres, responsables et tout disciple désirant une rencontre profonde avec Dieu."
+                }
+            ],
+            "bouton": "S'inscrire à la RST"
+        },
+        "transformation": {
+            "etiquette": "Transformation",
+            "titre": "Trois jours qui changent une vie",
+            "texte": "La RST est conçue pour briser les chaînes, renouveler l'esprit et repositionner chaque participant dans sa destinée. Un temps hors du commun pour une rencontre authentique avec Dieu.",
+            "image": "gemini_generated_image_67v09w67v09w67v0.png",
+            "points": [
+                "01 · Prière et intercession",
+                "02 · Enseignements puissants",
+                "03 · Délivrance et libération"
+            ]
+        },
+        "faq": {
+            "etiquette": "FAQ",
+            "titre": "Questions fréquentes sur la RST",
+            "texte": "Vous avez des questions sur les inscriptions, les cours ou les diplômes ? Retrouvez les réponses ici.",
+            "bouton": "S'inscrire à la RST",
+            "questions": [
+                {
+                    "question": "Comment participer à la RST ?",
+                    "reponse": "Contactez-nous au +225 01 60 85 08 18 ou rendez-vous à ICN Bingerville, route de la Sablière. Les inscriptions se font avant chaque session trimestrielle."
+                },
+                {
+                    "question": "Quel est le coût de participation ?",
+                    "reponse": "La participation à la RST est de 10 000 FCFA. Des facilités peuvent être accordées selon les cas."
+                },
+                {
+                    "question": "Quand se déroule la prochaine RST ?",
+                    "reponse": "La RST se tient chaque trimestre entre le 19 et le 22 du premier mois, soit en janvier, avril, juillet et octobre."
+                },
+                {
+                    "question": "À qui s'adresse la RST ?",
+                    "reponse": "La RST est ouverte à tous : pasteurs, appelés, anciens, diacres, responsables et tout disciple souhaitant vivre une transformation spirituelle profonde."
+                }
+            ]
+        },
+        "defilant": "Édition",
+        "galerie": [
+            "e9.jpg",
+            "789034063_28499552139735616_939666815656411596_n.jpg",
+            "e7.jpg",
+            "e10.jpg",
+            "gemini_generated_image_eplbifeplbifeplb.png",
+            "gemini_generated_image_67v09w67v09w67v0.png",
+            "e5.jpg",
+            "e8.jpg"
+        ]
+    },
+    "enseignements": {
+        "titre": "Nos enseignements",
+        "intro": "Des enseignements qui transforment des vies.",
+        "presentation": {
+            "etiquette": "Nos enseignements",
+            "titre": "Des enseignements qui transforment des vies",
+            "texte": "Le Rév. Augustin KOUAME partage chaque semaine des enseignements bibliques puissants. Retrouvez ici toutes les vidéos et suivez nos cultes en direct.",
+            "image": "p1.jpg",
+            "bouton": "Voir les vidéos"
+        },
+        "videos_titre": "Dernières vidéos",
+        "videos": [
+            {
+                "lien_youtube": "https://youtu.be/r81BsrBpq2g",
+                "titre": "Le meilleur candidat : Jésus-Christ"
+            },
+            {
+                "lien_youtube": "https://youtu.be/uWO-Mf71f-k",
+                "titre": "C'est par grâce que nous sommes sauvés et non par nos mérites · Éphésiens 2:8-9"
+            },
+            {
+                "lien_youtube": "https://youtu.be/I6hx-Ss-DI4",
+                "titre": "Le meilleur candidat : Jésus-Christ (extrait)"
+            }
+        ],
+        "direct": {
+            "titre": "Rejoignez-nous en live",
+            "texte": "Révérend Augustin KOUAMÉ · La course à la bénédiction. Suivez nos cultes et nos programmes en direct, où que vous soyez.",
+            "lien_youtube": "https://youtu.be/XHOmBV4js_E",
+            "bouton": "Regarder en direct"
+        }
+    },
+    "evenements": {
+        "titre": "Événements",
+        "intro": "Moments forts et événements passés : séminaires, retraites et célébrations.",
+        "categories": [
+            "Enseignement",
+            "Célébration",
+            "Séminaire"
+        ],
+        "liste": [
+            {
+                "titre": "Séminaire de Pentecôte 2026",
+                "categorie": "Enseignement",
+                "date": "21 au 24 mai 2026",
+                "image": "design-sans-titre-6.png",
+                "page": true,
+                "slug": "seminaire-de-pentecote-2026",
+                "texte": "Du 21 au 24 mai 2026, l'église ICN Bingerville a vécu des nuits de feu et de puissance lors du Séminaire de Pentecôte 2026. Sous la direction du Rév. Augustin KOUAME, quatre soirées intenses de prière, d'enseignement et de rencontre avec le Saint-Esprit ont marqué les cœurs. Inspiré d'Ézéchiel 37:9 « Que la Vie soit par les 4 vents », ce séminaire a appelé le souffle de Dieu sur chaque participant, pour une vie nouvelle et une foi renouvelée. De 19h à 21h chaque soir, ICN Bingerville s'est transformée en un lieu de réveil et de transformation profonde.",
+                "infos": [
+                    {
+                        "libelle": "Date",
+                        "valeur": "21 au 24 mai 2026"
+                    },
+                    {
+                        "libelle": "Lieu",
+                        "valeur": "ICN Bingerville"
+                    },
+                    {
+                        "libelle": "Orateur",
+                        "valeur": "Rév. Augustin KOUAME"
+                    },
+                    {
+                        "libelle": "Thème",
+                        "valeur": "Que la Vie soit par les 4 vents · Ézéchiel 37:9"
+                    }
+                ]
+            },
+            {
+                "titre": "Séminaire de Prise des Portes · Juin 2025",
+                "categorie": "Enseignement",
+                "date": "19 au 22 juin 2025",
+                "image": "e10.jpg",
+                "page": true,
+                "slug": "seminaire-de-prise-des-portes-juin-2025",
+                "texte": "Du 19 au 22 juin 2025, ICN Bingerville a organisé le Séminaire de Prise des Portes sur le thème « Proclamer une Année de Grâce du Seigneur », tiré d'Ésaïe 61:1. Chaque soir de 19h à 21h, et le dimanche de 8h à 11h30, le Rév. Augustin KOUAME a enseigné avec puissance sur l'autorité du croyant à proclamer et à saisir les grâces que Dieu réserve pour cette saison. Ces quatre jours ont été un appel prophétique à prendre possession des promesses divines, à ouvrir des portes spirituelles et à marcher dans la plénitude de ce que Dieu a préparé pour chaque participant.",
+                "infos": [
+                    {
+                        "libelle": "Date",
+                        "valeur": "19 au 22 juin 2025"
+                    },
+                    {
+                        "libelle": "Horaire",
+                        "valeur": "19h – 21h · dimanche 8h – 11h30"
+                    },
+                    {
+                        "libelle": "Lieu",
+                        "valeur": "ICN Bingerville, 150 m du Supermarché Bon Prix"
+                    },
+                    {
+                        "libelle": "Orateur",
+                        "valeur": "Rév. Augustin KOUAME"
+                    },
+                    {
+                        "libelle": "Référence",
+                        "valeur": "Ésaïe 61:1"
+                    },
+                    {
+                        "libelle": "Contact",
+                        "valeur": "+225 01 60 85 08 18 / 07 47 61 09 10"
+                    }
+                ]
+            },
+            {
+                "titre": "Retraite Spirituelle de Transformation",
+                "categorie": "Célébration",
+                "date": "11 au 14 septembre 2025",
+                "image": "e9.jpg",
+                "page": true,
+                "slug": "retraite-spirituelle-de-transformation-sept-2025",
+                "texte": "Du 11 au 14 septembre 2025, ICN Bingerville a accueilli la Retraite Spirituelle de Transformation (RST), une retraite intensive de 3 jours destinée aux pasteurs, appelés, anciens, diacres et responsables d'église. Sous le thème « Guéri dedans, guéri dehors, pourri dedans, pourri dehors », inspiré d'Esdras 4:15-24, le Rév. Augustin KOUAME a abordé deux sous-thèmes essentiels : « Pourquoi le ministère tangue encore ? » et « Traiter les arrière-plans familiaux ». Trois jours de guérison profonde, de transparence et de renouvellement.",
+                "infos": [
+                    {
+                        "libelle": "Date",
+                        "valeur": "11 au 14 septembre 2025"
+                    },
+                    {
+                        "libelle": "Durée",
+                        "valeur": "3 jours"
+                    },
+                    {
+                        "libelle": "Participation",
+                        "valeur": "10 000 FCFA"
+                    },
+                    {
+                        "libelle": "Lieu",
+                        "valeur": "ICN Bingerville, Route de la Sablière"
+                    },
+                    {
+                        "libelle": "Orateur",
+                        "valeur": "Rév. Augustin KOUAME"
+                    },
+                    {
+                        "libelle": "Référence",
+                        "valeur": "Esdras 4:15-24"
+                    }
+                ]
+            },
+            {
+                "titre": "G123 Famille Royale · Délivrance familiale",
+                "categorie": "Séminaire",
+                "date": "19 et 26 octobre",
+                "image": "e8.jpg",
+                "page": true,
+                "slug": "g123-famille-royale-delivrance-familiale",
+                "texte": "Les 19 et 26 octobre, l'Ambassade Royale Changeur de Vies (ARCV) a organisé le G123 Famille Royale sur le thème de la Délivrance Familiale, à l'église Changeur de Vies d'Angré Nouveau CHU. Le Rév. Augustin KOUAME y était invité comme orateur principal pour délivrer un message de libération et de restauration pour les familles. Accompagné des chantres Tatiana Gloire et Alex Levi, cet événement a été un temps puissant de prière, de louange et de délivrance pour des familles entières, sous le slogan « Invitez une famille et sauvez des vies ».",
+                "infos": [
+                    {
+                        "libelle": "Dates",
+                        "valeur": "19 et 26 octobre · 9h00"
+                    },
+                    {
+                        "libelle": "Lieu",
+                        "valeur": "Église Changeur de Vies, Angré Nouveau CHU"
+                    },
+                    {
+                        "libelle": "Orateur invité",
+                        "valeur": "Rév. Augustin KOUAME"
+                    },
+                    {
+                        "libelle": "Chantres",
+                        "valeur": "Tatiana Gloire et Alex Levi"
+                    },
+                    {
+                        "libelle": "Organisateur",
+                        "valeur": "Ambassade Royale Changeur de Vies (ARCV)"
+                    }
+                ]
+            },
+            {
+                "titre": "Prise de Portes · Comprendre les Saisons",
+                "categorie": "Célébration",
+                "date": "18 au 21 décembre 2025",
+                "image": "e7.jpg",
+                "page": true,
+                "slug": "seminaire-de-prise-de-portes-comprendre-les-saisons",
+                "texte": "Dans le cadre de la Retraite Spirituelle de Transformation (RST), ICN Bingerville a organisé le Séminaire de Prise de Portes sur le thème « Comprendre les Saisons de la Vie », inspiré de l'Ecclésiaste 3:1-3. Du 18 au 21 décembre 2025, de 18h à 21h, le Rév. Augustin KOUAME a guidé les participants à discerner les temps et les saisons de Dieu dans leur vie. La soirée du 31 décembre, de 20h à 01h, a été un temps de passage prophétique vers 2026. Cette série a également été l'occasion de présenter le livre « Comprendre et Contrôler les Portes du Temps ».",
+                "infos": [
+                    {
+                        "libelle": "Date",
+                        "valeur": "18 au 21 déc. 2025 + 31 déc. 2025"
+                    },
+                    {
+                        "libelle": "Horaire",
+                        "valeur": "18h – 21h · 31 déc. : 20h – 01h"
+                    },
+                    {
+                        "libelle": "Lieu",
+                        "valeur": "ICN Bingerville, Route de la Sablière"
+                    },
+                    {
+                        "libelle": "Orateur",
+                        "valeur": "Rév. Augustin KOUAME"
+                    },
+                    {
+                        "libelle": "Référence",
+                        "valeur": "Ecclésiaste 3:1-3"
+                    },
+                    {
+                        "libelle": "Livre présenté",
+                        "valeur": "Comprendre et Contrôler les Portes du Temps"
+                    }
+                ]
+            },
+            {
+                "titre": "Anniversaire du Rév. Augustin KOUAME",
+                "categorie": "Séminaire",
+                "date": "",
+                "image": "e6.jpg",
+                "page": false,
+                "slug": "",
+                "texte": "",
+                "infos": []
+            },
+            {
+                "titre": "Dédicace Dinatoire · Royale Édition",
+                "categorie": "Célébration",
+                "date": "",
+                "image": "e4.jpg",
+                "page": false,
+                "slug": "",
+                "texte": "",
+                "infos": []
+            },
+            {
+                "titre": "Des Citoyens Matures pour la Domination",
+                "categorie": "Enseignement",
+                "date": "",
+                "image": "e2.jpg",
+                "page": false,
+                "slug": "",
+                "texte": "",
+                "infos": []
+            },
+            {
+                "titre": "Séminaire de Prise de Portes · 2026, c'est maintenant !",
+                "categorie": "Séminaire",
+                "date": "",
+                "image": "e5.jpg",
+                "page": false,
+                "slug": "",
+                "texte": "",
+                "infos": []
+            },
+            {
+                "titre": "Cérémonie de Remise de Diplômes EBIR 2026",
+                "categorie": "Séminaire",
+                "date": "Samedi 27 juin 2026",
+                "image": "whatsapp-image-2026-06-16-at-1.02.48-pm.jpeg",
+                "page": true,
+                "slug": "ceremonie-de-remise-de-diplomes-ebir-2026",
+                "texte": "Le samedi 27 juin 2026, l'École Biblique du Royaume (EBIR) célèbre une étape historique : sa cérémonie de remise de diplômes pour la promotion 2024-2026 et ses 10 années d'existence. Sous le thème inspirant « Maturité spirituelle pour des leaders d'impact », cet événement solennel honore le parcours, la rigueur et l'engagement de nos étudiants. Dès 08h30, l'Ambassade du Salut à Bingerville devient le théâtre d'une célébration marquante, couronnant une décennie de formation au service du Royaume.",
+                "infos": [
+                    {
+                        "libelle": "Date",
+                        "valeur": "Samedi 27 juin 2026"
+                    },
+                    {
+                        "libelle": "Lieu",
+                        "valeur": "Ambassade du Salut · Bingerville"
+                    },
+                    {
+                        "libelle": "Événement",
+                        "valeur": "10 ans d'impact et remise de diplômes"
+                    },
+                    {
+                        "libelle": "Thème",
+                        "valeur": "Maturité spirituelle pour des leaders d'impact"
+                    }
+                ]
+            },
+            {
+                "titre": "Retraite Spirituelle Transformation de Saison 2026",
+                "categorie": "Séminaire",
+                "date": "",
+                "image": "789034063_28499552139735616_939666815656411596_n.jpg",
+                "page": false,
+                "slug": "",
+                "texte": "",
+                "infos": []
+            }
+        ]
+    },
+    "contact": {
+        "titre": "Contactez-nous",
+        "intro": "Une question, une inscription, une demande de prière ? Écrivez-nous ou passez nous voir à Bingerville.",
+        "formulaire_etiquette": "Écrivez-nous",
+        "formulaire_titre": "Parlons de votre appel",
+        "sujets": [
+            "Inscription à l'EBIR",
+            "Inscription à la RST",
+            "Demande de prière",
+            "Autre demande"
+        ]
+    }
+}

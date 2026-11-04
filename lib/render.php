@@ -2,6 +2,7 @@
 // Génère les pages HTML du site à partir de data/content.json.
 
 const IMG = 'img/p/';
+const SITE_URL = 'https://instrumentdechrist.org/';
 
 const NAV = [
     'index.html' => 'Accueil', 'a-propos.html' => 'À propos', 'ebir.html' => 'EBIR', 'rst.html' => 'RST',
@@ -110,11 +111,41 @@ function split(array $s, string $inner, bool $rev = false, string $sec = '', boo
 </div></section>';
 }
 
-function page_head(array $c, string $title, string $desc, string $page): string {
+function page_url(string $page): string { return SITE_URL . ($page === 'index.html' ? '' : $page); }
+
+/** Fiche d'identité pour Google : le site s'appelle « ICN », c'est une église à Bingerville. */
+function json_ld(array $c): string {
+    $s = $c['site'];
+    $same = array_values(array_filter([$s['facebook'] ?? '', $s['youtube'] ?? '']));
+    $data = [
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            ['@type' => 'WebSite', '@id' => SITE_URL . '#site', 'url' => SITE_URL, 'name' => $s['nom'],
+             'alternateName' => [$s['slogan'], $s['nom'] . ' – ' . $s['slogan']], 'inLanguage' => 'fr'],
+            ['@type' => ['Church', 'Organization'], '@id' => SITE_URL . '#icn', 'name' => $s['nom'] . ' – ' . $s['slogan'],
+             'alternateName' => [$s['nom'], $s['slogan'], 'Église ICN'], 'url' => SITE_URL,
+             'logo' => SITE_URL . img($s['logo']), 'image' => SITE_URL . img($s['logo']),
+             'description' => $s['seo_description'] ?? $s['pied_texte'], 'foundingDate' => '1997',
+             'email' => $s['email'], 'telephone' => tel($s['telephone']),
+             'address' => ['@type' => 'PostalAddress', 'streetAddress' => $s['adresse'], 'addressLocality' => 'Bingerville', 'addressCountry' => 'CI'],
+             'sameAs' => $same],
+        ],
+    ];
+    if (!$same) unset($data['@graph'][1]['sameAs']);
+    return '<script type="application/ld+json">' . json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) . '</script>';
+}
+
+/** $path : adresse réelle de la page quand elle diffère de l'entrée de menu (pages d'événements). */
+function page_head(array $c, string $title, string $desc, string $page, string $path = ''): string {
     $s = $c['site'];
     $menu = '';
-    foreach (NAV as $h => $t) $menu .= '<li><a href="' . $h . '"' . ($h === $page ? ' class="on"' : '') . '>' . $t . '</a></li>';
+    foreach (NAV as $h => $t) $menu .= '<li><a href="' . ($h === 'index.html' ? './' : $h) . '"' . ($h === $page ? ' class="on"' : '') . '>' . $t . '</a></li>';
     $logo = img($s['logo']);
+    $url = page_url($path ?: $page);
+    $home = $url === SITE_URL;
+    $verif = trim($s['google_verification'] ?? '');
+    // on accepte aussi la balise entière collée depuis Search Console
+    if (preg_match('/content="([^"]+)"/', $verif, $m)) $verif = $m[1];
     return '<!doctype html>
 <html lang="fr">
 <head>
@@ -122,10 +153,18 @@ function page_head(array $c, string $title, string $desc, string $page): string 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>' . e($title) . '</title>
 <meta name="description" content="' . e($desc) . '">
+<link rel="canonical" href="' . e($url) . '">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="' . e($s['nom']) . '">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="' . e($url) . '">
 <meta property="og:title" content="' . e($title) . '">
 <meta property="og:description" content="' . e($desc) . '">
-<meta property="og:image" content="' . $logo . '">
-<link rel="icon" href="' . $logo . '">
+<meta property="og:image" content="' . SITE_URL . $logo . '">
+<meta name="twitter:card" content="summary">
+' . ($verif !== '' ? '<meta name="google-site-verification" content="' . e($verif) . '">' . "\n" : '')
+. ($home ? json_ld($c) . "\n" : '') . '<link rel="icon" href="' . $logo . '">
+<link rel="apple-touch-icon" href="' . $logo . '">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -136,7 +175,7 @@ function page_head(array $c, string $title, string $desc, string $page): string 
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="' . e($s['nom']) . ', accueil"><img src="' . $logo . '" alt=""><span>' . e($s['nom']) . '<small>' . e($s['slogan']) . '</small></span></a>
+  <a class="brand" href="./" aria-label="' . e($s['nom']) . ', accueil"><img src="' . $logo . '" alt=""><span>' . e($s['nom']) . '<small>' . e($s['slogan']) . '</small></span></a>
   <ul class="menu">
     ' . $menu . '
   </ul>
@@ -154,12 +193,12 @@ function page_foot(array $c): string {
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a class="brand" href="index.html"><img src="' . img($s['logo']) . '" alt=""><span>' . e($s['nom']) . '</span></a>
+        <a class="brand" href="./"><img src="' . img($s['logo']) . '" alt=""><span>' . e($s['nom']) . '</span></a>
         <p>' . br($s['pied_texte']) . '</p>
       </div>
       <div>
         <h4>Lien</h4>
-        <ul><li><a href="index.html">Accueil</a></li><li><a href="a-propos.html#ambassades">Programmes</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="enseignements.html">Enseignements</a></li><li><a href="ebir.html#inscription">S\'engager</a></li></ul>
+        <ul><li><a href="./">Accueil</a></li><li><a href="a-propos.html#ambassades">Programmes</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="enseignements.html">Enseignements</a></li><li><a href="ebir.html#inscription">S\'engager</a></li></ul>
       </div>
       <div>
         <h4>Contact</h4>
@@ -202,7 +241,7 @@ function cta(array $c): string {
 
 function sub(string $title, string $text, string $name): string {
     return '<section class="hero sub"><div class="wrap"><div class="subbox">
-  <span class="crumb"><a href="index.html">Accueil</a> / ' . e($name) . '</span><h1>' . e($title) . '</h1><p class="lead">' . br($text) . '</p>
+  <span class="crumb"><a href="./">Accueil</a> / ' . e($name) . '</span><h1>' . e($title) . '</h1><p class="lead">' . br($text) . '</p>
 </div></div></section>
 ';
 }
@@ -286,7 +325,9 @@ function render_pages(array $c): array {
     $home5 = '';
     foreach (array_slice($evs, 0, 5) as $ev) $home5 .= ev_card($ev);
     $q = $a['qui'];
-    $P['index.html'] = page_head($c, $c['site']['nom'] . ' – ' . $c['site']['slogan'], $c['hero']['slides'][2]['sous_titre'] ?? $c['site']['slogan'], 'index.html')
+    $s = $c['site'];
+    $P['index.html'] = page_head($c, ($s['seo_titre'] ?? '') ?: $s['nom'] . ' – ' . $s['slogan'], ($s['seo_description'] ?? '') ?: $s['pied_texte'], 'index.html')
+        . "\n" . '<h1 class="sr-only">' . e($s['nom'] . ' – ' . $s['slogan']) . ', église à Bingerville (Côte d’Ivoire)</h1>'
         . "\n" . hero($c) . "\n\n"
         . split($q, ticks($q['points']) . '<a class="btn" href="a-propos.html">' . e($q['bouton']) . '</a>') . "\n\n"
         . '<section class="cream"><div class="wrap">' . head_block($a['formations']['etiquette'], $a['formations']['titre'], $a['formations']['texte']) . cards($a['formations']['cartes']) . center_btn($a['formations']['bouton'], 'ebir.html#inscription') . "</div></section>\n\n"
@@ -408,7 +449,7 @@ function render_pages(array $c): array {
         $facts = '';
         foreach ($x['infos'] as $fct) $facts .= '<li><b>' . e($fct['libelle']) . '</b>' . e($fct['valeur']) . '</li>';
         $pn = $n > 1 ? '<div class="pn"><a href="' . ev_href($prev) . '"><small>← Précédent</small>' . e($prev['titre']) . '</a><a href="' . ev_href($next) . '"><small>Suivant →</small>' . e($next['titre']) . '</a></div>' : '';
-        $P[ev_href($x)] = page_head($c, $x['titre'] . ' – ' . $c['site']['nom'], mb_substr($x['texte'], 0, 150) . '…', 'evenements.html')
+        $P[ev_href($x)] = page_head($c, $x['titre'] . ' – ' . $c['site']['nom'], mb_substr($x['texte'], 0, 150) . '…', 'evenements.html', ev_href($x))
             . "\n" . sub($x['titre'], $x['date'], $ev['titre'])
             . '<section><div class="wrap"><div class="detail">
     <div class="media rv"><img src="' . img($x['image']) . '" alt="' . e($x['titre']) . '"></div>
@@ -467,5 +508,14 @@ function build_site(string $root, array $c): array {
             }
         }
     }
+    // plan du site pour les moteurs de recherche
+    $urls = '';
+    foreach (array_keys($pages) as $name) {
+        $urls .= '<url><loc>' . e(page_url($name)) . '</loc><lastmod>' . date('Y-m-d') . '</lastmod>'
+            . '<priority>' . ($name === 'index.html' ? '1.0' : (str_starts_with($name, 'evenement-') ? '0.6' : '0.8')) . "</priority></url>\n";
+    }
+    file_put_contents($root . '/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>' . "\n"
+        . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n" . $urls . "</urlset>\n");
+    file_put_contents($root . '/robots.txt', "User-agent: *\nDisallow: /admin/\nDisallow: /data/\nDisallow: /lib/\n\nSitemap: " . SITE_URL . "sitemap.xml\n");
     return array_keys($pages);
 }

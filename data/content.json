@@ -12,7 +12,12 @@
         "logo": "design-sans-titre.png",
         "pied_texte": "ICN – Instrument de Christ pour les Nations. Un mouvement royal fondé en 1997 à Bouaké, pour former des disciples solides et les envoyer dans toutes les nations.",
         "newsletter": "Restez informé des activités, formations et événements d'ICN.",
-        "bouton_nav": "S'inscrire à l'EBIR"
+        "bouton_nav": "S'inscrire à l'EBIR",
+        "seo_titre": "ICN – Instrument de Christ pour les Nations | Église à Bingerville",
+        "seo_description": "ICN (Instrument de Christ pour les Nations) : église et ministère fondés en 1997, à Bingerville, Côte d’Ivoire. École biblique EBIR, retraites RST, enseignements et événements.",
+        "facebook": "",
+        "youtube": "",
+        "google_verification": ""
     },
     "hero": {
         "slides": [

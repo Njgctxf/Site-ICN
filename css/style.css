@@ -231,3 +231,6 @@ footer p{font-size:15px;max-width:320px}
   .cta-box{padding:56px 22px}
   form.f{padding:24px}
 }
+
+/* texte lu par Google et les lecteurs d’écran, invisible à l’écran */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

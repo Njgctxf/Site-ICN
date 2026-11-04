@@ -161,7 +161,7 @@ $c = load_content();
 $user = config()['user'] ?? 'admin';
 $title = 'Tableau de bord';
 $crumb = 'Vue d\'ensemble';
-$pageLink = '../index.html';
+$pageLink = '../';
 ob_start();
 
 if ($p === 'home') {
@@ -175,7 +175,7 @@ if ($p === 'home') {
     ];
     echo '<section class="welcome">
   <div><span class="eyebrow">' . e(ucfirst(fr_date(time()))) . '</span><h1>Bonjour, ' . e($user) . '</h1><p>Modifiez les textes, les images et les événements du site. Chaque enregistrement est publié immédiatement.</p>
-  <div class="welcome-acts"><a class="b gold" href="?p=evenements">' . ui_icon('plus') . 'Gérer les événements</a><a class="b glass" href="../index.html" target="_blank" rel="noopener">' . ui_icon('external') . 'Voir le site</a></div></div>
+  <div class="welcome-acts"><a class="b gold" href="?p=evenements">' . ui_icon('plus') . 'Gérer les événements</a><a class="b glass" href="../" target="_blank" rel="noopener">' . ui_icon('external') . 'Voir le site</a></div></div>
   <img src="../' . img($c['site']['logo']) . '" alt="">
 </section>
 <div class="stats">';
@@ -317,7 +317,7 @@ function auth_page(string $title, string $intro, string $form): never {
 <link rel="icon" href="' . $logo . '"><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="admin.css"></head>
 <body class="auth">
 <section class="brandside"><div class="bs-in"><img src="' . $logo . '" alt=""><h2>' . e($c['site']['nom']) . '</h2><p>' . e($c['site']['slogan']) . '</p><ul><li>' . ui_icon('check') . 'Textes, images et événements</li><li>' . ui_icon('check') . 'Publication immédiate</li><li>' . ui_icon('check') . 'Historique des versions</li></ul></div></section>
-<section class="formside"><form method="post" class="authbox"><span class="eyebrow">Tableau de bord</span><h1>' . e($title) . '</h1><p>' . e($intro) . '</p>' . csrf_field() . $form . '<a class="back" href="../index.html">' . ui_icon('left') . 'Retour au site</a></form></section>
+<section class="formside"><form method="post" class="authbox"><span class="eyebrow">Tableau de bord</span><h1>' . e($title) . '</h1><p>' . e($intro) . '</p>' . csrf_field() . $form . '<a class="back" href="../">' . ui_icon('left') . 'Retour au site</a></form></section>
 </body></html>';
     exit;
 }

@@ -13,7 +13,7 @@ const MAX_UPLOAD = 10 * 1024 * 1024;
 const IMG_KEYS = ['image', 'logo', 'pastille_image'];
 const IMG_LIST_KEYS = ['images', 'galerie', 'bande_photos'];
 const ICON_KEYS = ['icone', 'pastille_icone'];
-const LONG_KEYS = ['texte', 'reponse', 'intro', 'sous_titre', 'pied_texte', 'adresse', 'adresse_courte', 'newsletter'];
+const LONG_KEYS = ['seo_description', 'texte', 'reponse', 'intro', 'sous_titre', 'pied_texte', 'adresse', 'adresse_courte', 'newsletter'];
 
 const SECTIONS = [
     'site' => ['Infos générales', 'Nom, coordonnées, logo, pied de page'],
@@ -32,7 +32,9 @@ const LABELS = [
     'nom' => 'Nom', 'slogan' => 'Slogan', 'email' => 'E-mail (newsletter)', 'email_contact' => 'E-mail de contact',
     'telephone' => 'Téléphone', 'telephone2' => 'Téléphone 2', 'adresse' => 'Adresse complète', 'adresse_courte' => 'Adresse (pied de page)',
     'carte' => 'Lieu affiché sur la carte Google', 'logo' => 'Logo', 'pied_texte' => 'Texte du pied de page', 'newsletter' => 'Texte de la newsletter',
-    'bouton_nav' => 'Bouton du menu', 'etiquette' => 'Petite étiquette', 'titre' => 'Titre', 'texte' => 'Texte', 'image' => 'Image',
+    'bouton_nav' => 'Bouton du menu', 'seo_titre' => 'Titre Google (page de l’accueil)', 'seo_description' => 'Description Google (page de l’accueil)',
+    'facebook' => 'Lien de la page Facebook', 'youtube' => 'Lien de la chaîne YouTube', 'google_verification' => 'Code de vérification Google Search Console',
+    'etiquette' => 'Petite étiquette', 'titre' => 'Titre', 'texte' => 'Texte', 'image' => 'Image',
     'bouton' => 'Texte du bouton', 'points' => 'Points', 'cartes' => 'Cartes', 'icone' => 'Icône', 'slides' => 'Slides',
     'ligne1' => 'Titre – ligne 1', 'ligne2' => 'Titre – ligne 2 (en or)', 'sous_titre' => 'Sous-titre', 'bouton1' => 'Bouton principal',
     'lien1' => 'Lien du bouton principal', 'bouton2' => 'Bouton secondaire (vide = masqué)', 'lien2' => 'Lien du bouton secondaire',

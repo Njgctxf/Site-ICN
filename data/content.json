@@ -4,7 +4,7 @@
         "slogan": "Instrument de Christ pour les Nations",
         "email": "instrumentdechristdesnations@gmail.com",
         "email_contact": "kouameagustin07@gmail.com",
-        "telephone": "+225 07 08 93 86 47",
+        "telephone": "+225 07 47610910",
         "telephone2": "+225 01 60 85 08 18",
         "adresse": "Ambassade ICN, Bingerville, 200 m du Supermarché Bon Prix, route de la Sablière",
         "adresse_courte": "Ambassade ICN, Bingerville\nRoute de la Sablière",
@@ -44,15 +44,15 @@
                 "ligne1": "Retraite spirituelle",
                 "ligne2": "de transformation",
                 "icone": "calendrier",
-                "sous_titre": "Le 27 juin 2026",
+                "sous_titre": "Du 17 au 20 décembre 2026 · 08h à 22h",
                 "bouton1": "En savoir plus",
                 "lien1": "rst.html",
                 "bouton2": "S'inscrire à la RST",
                 "lien2": "rst.html#inscription",
-                "image": "789034063_28499552139735616_939666815656411596_n.jpg",
+                "image": "rst-66-edition-decembre.jpg",
                 "onglet": "Retraite RST",
-                "onglet_sous": "Le 27 juin 2026",
-                "pastille_titre": "3 jours intensifs",
+                "onglet_sous": "17 au 20 décembre",
+                "pastille_titre": "66e Édition · 5 000 F",
                 "pastille_sous": "ICN Bingerville",
                 "pastille_image": "",
                 "pastille_icone": "flame"
@@ -460,7 +460,7 @@
         ]
     },
     "rst": {
-        "titre": "Retraite Spirituelle de Transformation",
+        "titre": "Retraite Spirituelle Transformation",
         "intro": "Trois jours intensifs de prière, d'enseignement et de délivrance pour une transformation spirituelle profonde. La RST se tient chaque trimestre à ICN Bingerville.",
         "retraite": {
             "etiquette": "Retraite",
@@ -522,7 +522,7 @@
                 },
                 {
                     "question": "Quand se déroule la prochaine RST ?",
-                    "reponse": "La RST se tient chaque trimestre entre le 19 et le 22 du premier mois, soit en janvier, avril, juillet et octobre."
+                    "reponse": "La RST se tient chaque trimestre entre le 19 et le 22 du premier mois, soit en mars, juin, septembre et décembre."
                 },
                 {
                     "question": "À qui s'adresse la RST ?",
